@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Conteúdo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body class="bg-dark text-white">
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">PobreFlix</a>
+            <div class="collapse navbar-collapse show">
+                <ul class="navbar-nav ms-auto">
+                    <li><a class="nav-link" href="index.html">Início</a></li>
+                    <li><a class="nav-link" href="conteudo.html">Conteúdo</a></li>
+                    <li><a class="nav-link" href="destaques.html">Destaques</a></li>
+                    <li><a class="nav-link" href="formulario.html">Cadastro</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container mt-5">
+        <h2> Categorias de Filmes</h2>
+
+        <div class="accordion" id="accordionFilmes">
+
+
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#acao">
+                        Ação
+                    </button>
+                </h2>
+                <div id="acao" class="accordion-collapse collapse show">
+                    <div class="accordion-body">
+                        <ul>
+                            <li>Explosões e perseguições</li>
+                            <li>Heróis e vilões</li>
+                            <li>Filmes rápidos e intensos</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="accordion-item">
+                <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#comedia">
+                    Comédia
+                </button>
+                <div id="comedia" class="accordion-collapse collapse">
+                    <div class="accordion-body">
+                        <ul>
+                            <li>Humor leve</li>
+                            <li>Paródias</li>
+                            <li>Comédia romântica</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="accordion-item">
+                <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#terror">
+                    Terror
+                </button>
+                <div id="terror" class="accordion-collapse collapse">
+                    <div class="accordion-body">
+                        <ul>
+                            <li>Sobrenatural</li>
+                            <li>Psicológico</li>
+                            <li>Suspense intenso</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="accordion-item">
+                <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#romance">
+                    Romance
+                </button>
+                <div id="romance" class="accordion-collapse collapse">
+                    <div class="accordion-body">
+                        <ul>
+                            <li>Histórias de amor</li>
+                            <li>Dramas românticos</li>
+                            <li>Relacionamentos</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="accordion-item">
+                <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#ficcao">
+                    Ficção Científica
+                </button>
+                <div id="ficcao" class="accordion-collapse collapse">
+                    <div class="accordion-body">
+                        <ul>
+                            <li>Viagem no tempo</li>
+                            <li>Espaço e tecnologia</li>
+                            <li>Futuro distópico</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="accordion-item">
+                <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#animacao">
+                    Animação
+                </button>
+                <div id="animacao" class="accordion-collapse collapse">
+                    <div class="accordion-body">
+                        <ul>
+                            <li>Filmes infantis</li>
+                            <li>Aventura animada</li>
+                            <li>Desenhos famosos</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
